@@ -98,3 +98,13 @@ npm run check   # structure, read-only scan, MCP write surface absent
 | Reversible archive | ✅ | ✅ | ✅ |
 | Version upgrades / MCP uninstall | ❌ advisory only | ❌ advisory only | ❌ advisory only |
 | Starting MCP servers / executing skill scripts | ❌ out of scope | ❌ out of scope | ❌ out of scope |
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [Harness Doctor](https://github.com/dongsheng123132/harness-doctor): 只读检查 DSH、Claude Code、Codex 与 OpenClaw 的路径、版本和环境，生成脱敏支持包。
+- [CliFleet](https://github.com/dongsheng123132/clifleet): 原名 OpenCodex。以项目文件夹为起点，在同一工作台分屏运行 AI 编程终端；轻量原生桌面应用，持续迭代中。
+- [模型公社 · Model Commons](https://github.com/dongsheng123132/model-commons): 证据优先的模型供给侧登记册：每条免费/试用/本地/低价供给都要求一手链接与复查期限，过期就标 stale，矛盾就进隔离区而不是删掉。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-ai-optimize-master)。
