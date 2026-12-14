@@ -1,6 +1,6 @@
 # AI Optimize Master · know where every skill came from, review the change, restore the config
 
-**作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)** — 全部开源项目：[hequbing.com/#works](https://www.hequbing.com/#works)
+**作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)** — 全部开源项目：[hequbing.com 项目页](https://www.hequbing.com/#p-ai-optimize-master)
 
 > For people who run Claude Code, Codex, Cursor, DSH, OpenClaw and Hermes side by side:
 > how many copies of that skill do you have? Which ones point at files that no longer
